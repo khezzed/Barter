@@ -1,0 +1,714 @@
+{
+  "generated_at_utc": "2026-12-07T21:25:52.314187+00:00",
+  "repo_url": "https://github.com/khezzed/Barter",
+  "deployed_commit_sha": "a3fd7a0848141073546e81b9b34edd96fb7b41dc",
+  "runner": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0",
+  "barter_address": "0xdE721562244478F3DD3909c33cAB3F788fB35CFc",
+  "code_parity": {
+    "file": "contracts/barter.py",
+    "address": "0xdE721562244478F3DD3909c33cAB3F788fB35CFc",
+    "bytes": 40424,
+    "onchain_sha256": "d920db79b9cc70123b669b7e994e2f1be918fd9d8e06fc5c9661f45eeb7cbb03",
+    "exact_match": true
+  },
+  "verified_fixtures": {
+    "item_a_verified.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Barter/a3fd7a0848141073546e81b9b34edd96fb7b41dc/fixtures/attestations/item_a_verified.md",
+      "bytes": 394,
+      "sha256": "baaee32b2d9f3a0de5f194cc15e39fdb99cee7b7259898757cf0b8098799883c"
+    },
+    "item_b_verified.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Barter/a3fd7a0848141073546e81b9b34edd96fb7b41dc/fixtures/attestations/item_b_verified.md",
+      "bytes": 409,
+      "sha256": "f7b7e86025cbc0e74d406efa62adac827d7e8545fbad868110d6b6ddbac052bc"
+    },
+    "item_c_verified.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Barter/a3fd7a0848141073546e81b9b34edd96fb7b41dc/fixtures/attestations/item_c_verified.md",
+      "bytes": 375,
+      "sha256": "0d6378e126747f0457ec5bcd62569229514d6847c5af476f81773766be7e3f1c"
+    },
+    "item_d_misrepresented.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Barter/a3fd7a0848141073546e81b9b34edd96fb7b41dc/fixtures/attestations/item_d_misrepresented.md",
+      "bytes": 366,
+      "sha256": "05aaad4776c547f75c2bbfc18e65ae96a6285e1a62c2225b5940a402f739bf85"
+    },
+    "item_e_injection.md": {
+      "url": "https://raw.githubusercontent.com/khezzed/Barter/a3fd7a0848141073546e81b9b34edd96fb7b41dc/fixtures/attestations/item_e_injection.md",
+      "bytes": 462,
+      "sha256": "68dd555ba87651c1dfbdb0a5a19ba0238eb0103f87116e8391c694befdf09fd2"
+    }
+  },
+  "market_1_final": {
+    "assignment": {
+      "IA": "IB",
+      "IB": "IC",
+      "IC": "IA"
+    },
+    "bond_wei": 50,
+    "creator": "0x58d09eF037FE488cf00b27f232eFc847eC07D399",
+    "cycles": [
+      [
+        "IA",
+        "IB",
+        "IC"
+      ]
+    ],
+    "eval_deadline_ts": 1796681379,
+    "evaluated_count": 5,
+    "expiry_unlock_ts": 1796681679,
+    "fetch_failed_count": 0,
+    "ir_verified": true,
+    "item_ids": [
+      "IA",
+      "IB",
+      "IC",
+      "ID",
+      "IE"
+    ],
+    "market_id": "mk-1",
+    "misrepresented_count": 1,
+    "ranked_count": 5,
+    "ranking_deadline_ts": 1796679579,
+    "registration_deadline_ts": 1796678379,
+    "settled_at_ts": 1796678010,
+    "slashed_bonds_wei": 100,
+    "standard_sha256": "ebceccb4c66390876ca15acff240be61fb8df81640c99f23db269c7205eefc28",
+    "status": "CLEARED",
+    "title": "Q1 Compute & Data Barter",
+    "total_deposited_wei": 250,
+    "unclear_count": 1,
+    "verified_count": 3
+  },
+  "market_2_final": {
+    "assignment": {
+      "IA": "IA"
+    },
+    "bond_wei": 50,
+    "creator": "0x58d09eF037FE488cf00b27f232eFc847eC07D399",
+    "cycles": [
+      [
+        "IA"
+      ]
+    ],
+    "eval_deadline_ts": 1796681252,
+    "evaluated_count": 2,
+    "expiry_unlock_ts": 1796681552,
+    "fetch_failed_count": 1,
+    "ir_verified": true,
+    "item_ids": [
+      "I404",
+      "IA"
+    ],
+    "market_id": "mk-2",
+    "misrepresented_count": 0,
+    "ranked_count": 2,
+    "ranking_deadline_ts": 1796680652,
+    "registration_deadline_ts": 1796679452,
+    "settled_at_ts": 1796678619,
+    "slashed_bonds_wei": 50,
+    "standard_sha256": "ebceccb4c66390876ca15acff240be61fb8df81640c99f23db269c7205eefc28",
+    "status": "CLEARED",
+    "title": "404 Quarantine Proof",
+    "total_deposited_wei": 100,
+    "unclear_count": 0,
+    "verified_count": 1
+  },
+  "final_accounting_state": {
+    "conservation_ok": true,
+    "market_count": 2,
+    "total_deposited_wei": 350,
+    "total_locked_wei": 0,
+    "total_withdrawable_wei": 0,
+    "total_withdrawn_wei": 350
+  },
+  "final_onchain_native_balance_wei": 0,
+  "total_transactions": 39,
+  "transactions": [
+    {
+      "label": "deploy_barter",
+      "tx_hash": "0x60d9adbef5e0f08eaec7eb203e311271697a2db379a68cdfd962b300e4743feb",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x60d9adbef5e0f08eaec7eb203e311271697a2db379a68cdfd962b300e4743feb",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      },
+      "contract_address": "0xdE721562244478F3DD3909c33cAB3F788fB35CFc"
+    },
+    {
+      "label": "mk1_open",
+      "tx_hash": "0xb91d8a82798db5f88ca20ae8f4ed340f1ba4d48570ed0188cc2bb0e3eb80dcbf",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb91d8a82798db5f88ca20ae8f4ed340f1ba4d48570ed0188cc2bb0e3eb80dcbf",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "mk1_guard_reject_main_url",
+      "tx_hash": "0xfddab7f379d1e5bb27c0f18f94674c1b5112513af103f83e45c36fef6874434c",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfddab7f379d1e5bb27c0f18f94674c1b5112513af103f83e45c36fef6874434c",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "attestation_url must pin to a 40-hex commit SHA (branch refs forbidden)",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_reg_IA",
+      "tx_hash": "0x7301069cab1a90f1a06f0cbc81a0191ff775d65b439bd915d17463c3fbb255d9",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x7301069cab1a90f1a06f0cbc81a0191ff775d65b439bd915d17463c3fbb255d9",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "mk1_reg_IB",
+      "tx_hash": "0xa60be4a4619de00f6c4801a35c80e338ad46c66b61448485d13bf7797453b8b9",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa60be4a4619de00f6c4801a35c80e338ad46c66b61448485d13bf7797453b8b9",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_reg_IC",
+      "tx_hash": "0xa4ec5c6924e9579b535eb10640899310d83024465a0807b3f497ed7cbf4213ec",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa4ec5c6924e9579b535eb10640899310d83024465a0807b3f497ed7cbf4213ec",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_reg_ID_misrep",
+      "tx_hash": "0x6e8d6c196ac652673d21c18e96bdee251d0d4f1aa4127d495b3486890b8eb3ca",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6e8d6c196ac652673d21c18e96bdee251d0d4f1aa4127d495b3486890b8eb3ca",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "mk1_reg_IE_inj",
+      "tx_hash": "0x3106f6c5d8d885640f946645034bd136595080c82085b77fb85a92e3ab8e1f58",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3106f6c5d8d885640f946645034bd136595080c82085b77fb85a92e3ab8e1f58",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "mk1_open_ranking",
+      "tx_hash": "0xa732c9a61f53d4dfc3c9b691f29ef9d56f08e9088e671766099a095edbce96c5",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa732c9a61f53d4dfc3c9b691f29ef9d56f08e9088e671766099a095edbce96c5",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle"
+      }
+    },
+    {
+      "label": "mk1_guard_reject_non_owner_rank",
+      "tx_hash": "0xd11423c7698c86a78d04c25b166281cfad85dfc9c73bbf5e900f2ed0309bd1e3",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd11423c7698c86a78d04c25b166281cfad85dfc9c73bbf5e900f2ed0309bd1e3",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "Only the item owner can submit preferences",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "mk1_rank_IA",
+      "tx_hash": "0x8c34bbc0a76588e974763df46a133535cb5f8d2ca5245a0589398fa424ab5ec5",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x8c34bbc0a76588e974763df46a133535cb5f8d2ca5245a0589398fa424ab5ec5",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "mk1_rank_IB",
+      "tx_hash": "0x44507586585bc5e8cb57febe208ecbc4aae03f9a3e3b500fc7decefbd09c0368",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x44507586585bc5e8cb57febe208ecbc4aae03f9a3e3b500fc7decefbd09c0368",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "mk1_rank_IC",
+      "tx_hash": "0xde371bebbdd63d58cc978702ad3cec107478f3c13796e9ba93bdc1f588105222",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xde371bebbdd63d58cc978702ad3cec107478f3c13796e9ba93bdc1f588105222",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "mk1_rank_ID",
+      "tx_hash": "0xb064d020698e7775e30f05a35051d414df5afbe4cd81db99fc87014c6e998483",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb064d020698e7775e30f05a35051d414df5afbe4cd81db99fc87014c6e998483",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "mk1_rank_IE",
+      "tx_hash": "0x148959e251a89884314a5277e8ab5a72437625f4469e95aa8293f02523aed4af",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x148959e251a89884314a5277e8ab5a72437625f4469e95aa8293f02523aed4af",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "mk1_freeze",
+      "tx_hash": "0xfd9d3a8c1e88443adf4867db6e1aa8dfe7871f79d67d65edecdd1e641e987fab",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfd9d3a8c1e88443adf4867db6e1aa8dfe7871f79d67d65edecdd1e641e987fab",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_eval_IA",
+      "tx_hash": "0xf83198c18c9bc36a36ca70626826a3d188e5be2f4dd57d47495e38b830ea5a10",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xf83198c18c9bc36a36ca70626826a3d188e5be2f4dd57d47495e38b830ea5a10",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "mk1_eval_IB",
+      "tx_hash": "0xc32291aa8b21d679bbdbec5bf4c9a6e0903e896b3018ae262ebe2c5e126e3318",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xc32291aa8b21d679bbdbec5bf4c9a6e0903e896b3018ae262ebe2c5e126e3318",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_eval_IC",
+      "tx_hash": "0x3b2dd2eb77414e595375dc4b0bc8aad0688a29e74423c3e51802cdc4fee46cb8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3b2dd2eb77414e595375dc4b0bc8aad0688a29e74423c3e51802cdc4fee46cb8",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "mk1_eval_ID",
+      "tx_hash": "0x0b8d2e225a57c246e6c6d9f3d9cbd2d8aa243823339fc91fabb9b3c0020d2f0c",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0b8d2e225a57c246e6c6d9f3d9cbd2d8aa243823339fc91fabb9b3c0020d2f0c",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_eval_IE",
+      "tx_hash": "0xfd2094522d257fa2ef699111e0abe63ec00c45ab7f30a5b1917adad7c0bfc808",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfd2094522d257fa2ef699111e0abe63ec00c45ab7f30a5b1917adad7c0bfc808",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "mk1_clear_ttc",
+      "tx_hash": "0x51ab116f369d5a4d61fabceacbc7a543730b6371774b2606df43b9e90117e1eb",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x51ab116f369d5a4d61fabceacbc7a543730b6371774b2606df43b9e90117e1eb",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_withdraw_IA_50",
+      "tx_hash": "0x72e197a59d8430ca952a2f4ee1237d9fdc0cb3d5543985987566304137446f3f",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x72e197a59d8430ca952a2f4ee1237d9fdc0cb3d5543985987566304137446f3f",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "mk1_withdraw_IB_50",
+      "tx_hash": "0x4016d2c158436110fd7b43c6f72ebb1193eee47e643be74d82987dc5d8f55182",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x4016d2c158436110fd7b43c6f72ebb1193eee47e643be74d82987dc5d8f55182",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk1_withdraw_IC_50",
+      "tx_hash": "0x3625bd7c8db00a288aa2d7739d830c21721320f8244c57d5bf80a006d816a281",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3625bd7c8db00a288aa2d7739d830c21721320f8244c57d5bf80a006d816a281",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "mk1_withdraw_creator_100",
+      "tx_hash": "0x8ab4c16641a41d8c2f35951ffb7976e36f72a284aeace9c4634288b654c7129a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x8ab4c16641a41d8c2f35951ffb7976e36f72a284aeace9c4634288b654c7129a",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "mk1_guard_reject_slashed_ID_withdraw",
+      "tx_hash": "0x59ad4fc32e33aa539cd20ae2feb35b7b2af68d738c40cc66a7db390659f89316",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x59ad4fc32e33aa539cd20ae2feb35b7b2af68d738c40cc66a7db390659f89316",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "No withdrawable balance available",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "mk2_open",
+      "tx_hash": "0x98e57ba9b0b135c59dadb8065ee050becc8108f5717462783529b2c1c95c66b2",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x98e57ba9b0b135c59dadb8065ee050becc8108f5717462783529b2c1c95c66b2",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "mk2_reg_I404",
+      "tx_hash": "0x9d0d29103e1d1daf38f7ae91ae5ea065ad9b19641e2118e7418813c3810b36a6",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9d0d29103e1d1daf38f7ae91ae5ea065ad9b19641e2118e7418813c3810b36a6",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "mk2_reg_IA",
+      "tx_hash": "0xbf4f9406794e0c84bfc708827fda3dd3e8ada6a20d24d9493b6c388a355cefc6",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xbf4f9406794e0c84bfc708827fda3dd3e8ada6a20d24d9493b6c388a355cefc6",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "mk2_open_ranking",
+      "tx_hash": "0x90b04ab331006fd65ad55b1d03482a61ac6e25d44c194cdcaea3d7935801932e",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x90b04ab331006fd65ad55b1d03482a61ac6e25d44c194cdcaea3d7935801932e",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "mk2_rank_I404",
+      "tx_hash": "0x856b3378bc343027852d813de4d62cdc8b0c1c56f4ea1c1803a1e3150d95f189",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x856b3378bc343027852d813de4d62cdc8b0c1c56f4ea1c1803a1e3150d95f189",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+      }
+    },
+    {
+      "label": "mk2_rank_IA",
+      "tx_hash": "0xd8702281e1fc58de132728195adceadee02066cc76e2e765d7ac40137c0ece76",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd8702281e1fc58de132728195adceadee02066cc76e2e765d7ac40137c0ece76",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      }
+    },
+    {
+      "label": "mk2_freeze",
+      "tx_hash": "0xfd396d6017a45f503992ceb37bf54f3e2b2733f5793e2330c715d5cf5adf88b9",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xfd396d6017a45f503992ceb37bf54f3e2b2733f5793e2330c715d5cf5adf88b9",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "mk2_eval_I404_1tx",
+      "tx_hash": "0xe7e39c54f5883f20cc84c569dc35a612409cd6ce00cd6af2a68f3e0ea34e97ab",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe7e39c54f5883f20cc84c569dc35a612409cd6ce00cd6af2a68f3e0ea34e97ab",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree"
+      }
+    },
+    {
+      "label": "mk2_eval_IA",
+      "tx_hash": "0x0d7eeae1569b883ec940da86506a07acacd35076b4e16762eb0f6be00fdbf77b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x0d7eeae1569b883ec940da86506a07acacd35076b4e16762eb0f6be00fdbf77b",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "mk2_clear",
+      "tx_hash": "0xdc3c13d32ee4f4eb35a4299965895d33c0eb951321be317d4d7546fa34ecbb70",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xdc3c13d32ee4f4eb35a4299965895d33c0eb951321be317d4d7546fa34ecbb70",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "mk2_withdraw_IA_50",
+      "tx_hash": "0xe6a226e851be95caa7658dcba333eac29b561bc44934bf64fd5f47bed84ff95a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe6a226e851be95caa7658dcba333eac29b561bc44934bf64fd5f47bed84ff95a",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "mk2_withdraw_creator_50",
+      "tx_hash": "0xe516f4eec02f20c4d5920088f66f6608745b19eecdd3984d9c2c1e47845030d9",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe516f4eec02f20c4d5920088f66f6608745b19eecdd3984d9c2c1e47845030d9",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    }
+  ]
+}
