@@ -1,0 +1,9 @@
+[project]
+name = "barter"
+version = "0.1.0"
+description = "Evidence-Verified Multi-Party Top Trading Cycles (TTC) Exchange Intelligent Contract on GenLayer"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/direct"]
+addopts = "-ra"
